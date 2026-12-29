@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Node.js
+node_modules/
+frontend/dist/
+.npm/
+.yarn/
+.pnpm-store/
+*.tsbuildinfo
+
+# Runtime uploads and generated output
+backend/uploaded_blueprints/*
+!backend/uploaded_blueprints/sample_blueprint.png
+*.log
+coverage/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build and archive artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+*.zip
+*.tar
+*.gz
